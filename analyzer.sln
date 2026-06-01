@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.8.34330.188
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "analyzer", "analyzer.csproj", "{189B3A86-478A-4072-9F75-467A4560612F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{189B3A86-478A-4072-9F75-467A4560612F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{189B3A86-478A-4072-9F75-467A4560612F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{189B3A86-478A-4072-9F75-467A4560612F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{189B3A86-478A-4072-9F75-467A4560612F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {45DB999C-31D7-4E99-88FF-2B16884FF3FA}
+	EndGlobalSection
+EndGlobal
